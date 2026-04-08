@@ -1,0 +1,15 @@
+[project]
+name = "it-support-agent-demo"
+version = "0.1.0"
+description = "Small full-stack enterprise AI assistant demo built with Gradio, PydanticAI, and OpenAI."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gradio>=5.0.0",
+    "pydantic>=2.7.0",
+    "pydantic-ai>=0.0.0",
+    "python-dotenv>=1.0.1",
+]
+
+[tool.uv]
+package = false
